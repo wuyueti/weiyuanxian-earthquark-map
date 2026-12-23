@@ -1,0 +1,9 @@
+weiyuan-github/
+├── index.html          # 页面骨架：导航、6个板块、页脚、返回顶部
+├── css/style.css       # 全部样式（配色、响应式布局、导航高亮）
+├── js/data.js          # 网站所有文字内容（县情、乡镇、避险、预警等）
+├── js/main.js          # 原生 JS：按 data.js 渲染页面 + 导航跟随滚动高亮
+├── assets/map.svg      # 渭源县行政区划示意图（16个乡镇、县政府驻地、渭河）
+├── tools/build_single.py  # 把上面几部分合并成一个 HTML 文件的脚本
+├── index-single.html   # 合并后的单文件版（生成结果）
+└── README.md           # 项目简介、运行环境、安装与使用步骤、关键提示词记录
